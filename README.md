@@ -1,6 +1,6 @@
 # FukAny1: Date Anyone in Vice City [BETA]
 
-**[⬇️ Download FukAny1-Beta-v0.1.zip](https://github.com/Kingy420/fukany1/releases)** · Beta v0.1 · [YouTube showcase](https://www.youtube.com/shorts/YF6PddrwtBc)
+**[⬇️ Download FukAny1-Beta-v0.1.1.zip](https://github.com/Kingy420/fukany1/releases)** · Beta v0.1.1 · [YouTube showcase](https://www.youtube.com/shorts/YF6PddrwtBc)
 
 ![FukAny1: Date Anyone in Vice City](screenshots/01.webp)
 
@@ -62,22 +62,24 @@ FukAny1 puts a full dating app on your in-game phone. Match with people around V
 
 **⚙️ Easy settings**
 - Simple on/off switches for almost everything, with mouse and keyboard or controller.
-- Pick your own keys and buttons.
+- Pick your own keys, and change every controller button in the Controller tab.
 - My Partners editor: change any partner's level, mood or status whenever you like.
 - Got dumped? Bring them back in the settings.
 
 ## How to use
 
-1. Open your in-game phone and pick the **FukAny1** app.
+1. Open your in-game phone and pick the **FukAny1** app. No icon? With your phone out, press Comma (controller: LB / L1 + D-pad Right).
 2. Make your profile and start swiping. Everything is explained on screen.
-3. All the settings are in the app under **Config**. You can set your own key or controller buttons for them there.
+3. All the settings are in the app under **Config**. Or press Full stop any time (controller: LB / L1 + RS / R3). Change the two keys under **General**, and every controller button under **Controller**.
 
 | Do this | To |
 |---|---|
 | Aim at someone while unarmed, then 1 (controller: A) | Flirt with someone new |
 | Aim at your partner | Open the partner menu (hug, kiss, dance, car options and more) |
 | 1 - 9, 0 for the next page | Pick from the partner menu |
-| Controller: hold L2, D-pad to move, A to pick | The same menu on a controller |
+| Controller: hold LT / L2, D-pad to move, A / Cross to pick | The same menu on a controller |
+| Phone out, then Comma (controller: LB / L1 + D-pad Right) | Open or close the app |
+| Full stop (controller: LB / L1 + RS / R3) | Open the settings |
 
 ## Requirements
 
@@ -89,11 +91,13 @@ No game files are changed.
 
 1. Install VODKA (or another ASI loader) with Kerosene's ViceHook and check it works in game.
 2. Close the game.
-3. Extract FukAny1-Beta-v0.1.zip. It's a big one because of the 499 profile photos.
+3. Extract FukAny1-Beta-v0.1.1.zip. It's a big one because of the 499 profile photos.
 4. Copy these three into your mods folder (for VODKA that's Vodka/mods, the one with ViceHook.dll in it): FukAny1.asi, FukAny1.ini and the whole FukAny1 folder. Don't take only the photos out, the app needs everything in that folder.
 5. Start the game and open FukAny1 on your phone.
 
 Back up your save before turning on "Affects the story relationship". It changes Jason and Lucia's real relationship in your saved game, so it's off by default.
+
+**Updating from v0.1?** Close the game and replace only FukAny1.asi. Your profile, matches and partners stay. Your old open key (End) stays too, until you change it under Config > General.
 
 Uninstall: close the game, then delete FukAny1.asi, FukAny1.ini and the FukAny1 folder. Your matches and partners are in that folder, so keep it if you want them back later.
 
@@ -104,7 +108,7 @@ Found a bug? Send ViceHook.log from your mods folder and tell me what you were d
 Made by Kingy420 - https://www.youtube.com/@officialkingyy  
 Uses MIT licensed code from Kerosene (ACDevkit and contributors) and ViceHook (Ethan Aldrich). Body size work builds on Kerosene's Body Shape, which credits the Modmee Character Editor, KLVS and Z-ROX. Location data from gtadb.org (CC BY 4.0).
 
-SHA-256: e57ab96086d779c7836fb8de633622aeb9d65baf0b61df61a6e3e5e791a0c2b8
+SHA-256: 3d04d2af419e2fbd7455a719154e0daf5e6304d5257eebd2b56d08d77f24f2d4
 
 ## Screenshots
 
