@@ -1,12 +1,12 @@
-# FukAny1: Date Anyone in Vice City [BETA]
+# FukAny1: Date Anyone in the City [BETA]
 
-**[⬇️ Download FukAny1-Beta-v0.1.zip](https://github.com/Kingy420/fukany1/releases)** · Beta v0.1 · [YouTube](https://www.youtube.com/@officialkingyy)
+**[⬇️ Download FukAny1-Beta-v0.1.zip](https://github.com/Kingy420/fukany1/releases)** · Beta v0.1 · [YouTube showcase](https://www.youtube.com/shorts/YF6PddrwtBc)
 
-![FukAny1: Date Anyone in Vice City](screenshots/01.webp)
+![FukAny1: Date Anyone in the City](screenshots/01.webp)
 
 📱 **SWIPE. MATCH. DATE. RIDE OR DIE.**
 
-FukAny1 puts a full dating app on your phone in GTA VI. Match with people around Vice City on the FukAny1 app or by flirting with any NPC you see in person, take them out, grow the relationship from Just met to Ride or die, and have them live, drive and fight beside you. Play as Jason or Lucia, and date women, men or both.
+FukAny1 puts a full dating app on your in-game phone. Match with people around the city on the FukAny1 app or by flirting with any NPC you see in person, take them out, grow the relationship from Just met to Ride or die, and have them live, drive and fight beside you. Play as Jason or Lucia, and date women, men or both.
 
 ⚠️ This is a BETA.
 
@@ -81,7 +81,7 @@ FukAny1 puts a full dating app on your phone in GTA VI. Match with people around
 
 ## Requirements
 
-GTA VI PC (game version 1.0.2.1) and an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA. Made with ViceHook 0.3.5.
+The PC port (game version 1.0.2.1) and an ASI loader with Kerosene's ViceHook (https://github.com/ACDevkit/Kerosene), e.g. VODKA. Made with ViceHook 0.3.5.
 
 No game files are changed.
 
@@ -144,6 +144,5 @@ SHA-256: e57ab96086d779c7836fb8de633622aeb9d65baf0b61df61a6e3e5e791a0c2b8
 💻 My other mods: https://github.com/Kingy420  
 🔔 Subscribe: https://www.youtube.com/@officialkingyy
 
-\#GTA6 #GTA6Mods #GTAVI
 
-This is a fan-made mod. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. AI was partly used to make this mod.
+This is a fan-made mod. It is not affiliated with or endorsed by the game's developer or publisher. AI was partly used to make this mod.
