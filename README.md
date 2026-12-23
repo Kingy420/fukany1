@@ -1,12 +1,12 @@
-# FukAny1: Date Anyone in the City [BETA]
+# FukAny1: Date Anyone in Vice City [BETA]
 
 **[⬇️ Download FukAny1-Beta-v0.1.zip](https://github.com/Kingy420/fukany1/releases)** · Beta v0.1 · [YouTube showcase](https://www.youtube.com/shorts/YF6PddrwtBc)
 
-![FukAny1: Date Anyone in the City](screenshots/01.webp)
+![FukAny1: Date Anyone in Vice City](screenshots/01.webp)
 
 📱 **SWIPE. MATCH. DATE. RIDE OR DIE.**
 
-FukAny1 puts a full dating app on your in-game phone. Match with people around the city on the FukAny1 app or by flirting with any NPC you see in person, take them out, grow the relationship from Just met to Ride or die, and have them live, drive and fight beside you. Play as Jason or Lucia, and date women, men or both.
+FukAny1 puts a full dating app on your in-game phone. Match with people around Vice City on the FukAny1 app or by flirting with any NPC you see in person, take them out, grow the relationship from Just met to Ride or die, and have them live, drive and fight beside you. Play as Jason or Lucia, and date women, men or both.
 
 ⚠️ This is a BETA.
 
