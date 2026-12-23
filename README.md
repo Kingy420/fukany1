@@ -108,35 +108,43 @@ SHA-256: e57ab96086d779c7836fb8de633622aeb9d65baf0b61df61a6e3e5e791a0c2b8
 
 ## Screenshots
 
-![Screenshot 2](screenshots/02.webp)
+![Dating app on your phone](screenshots/02.webp)
 
-![Screenshot 3](screenshots/03.webp)
+![499 people to meet](screenshots/03.webp)
 
-![Screenshot 4](screenshots/04.webp)
+![Everyone is different](screenshots/04.webp)
 
-![Screenshot 5](screenshots/05.webp)
+![See them for real](screenshots/05.webp)
 
-![Screenshot 6](screenshots/06.webp)
+![It's a match](screenshots/06.webp)
 
-![Screenshot 7](screenshots/07.webp)
+![They text back](screenshots/07.webp)
 
-![Screenshot 8](screenshots/08.webp)
+![FukAny1 Gold](screenshots/08.webp)
 
-![Screenshot 9](screenshots/09.webp)
+![Walk up and flirt](screenshots/09.webp)
 
-![Screenshot 10](screenshots/10.webp)
+![70 date spots](screenshots/10.webp)
 
-![Screenshot 11](screenshots/11.webp)
+![Relationship levels](screenshots/11.webp)
 
-![Screenshot 12](screenshots/12.webp)
+![Get closer](screenshots/12.webp)
 
-![Screenshot 13](screenshots/13.webp)
+![No partner limit](screenshots/13.webp)
 
-![Screenshot 14](screenshots/14.webp)
+![They stay with you](screenshots/14.webp)
 
-![Screenshot 15](screenshots/15.webp)
+![They fight beside you](screenshots/15.webp)
 
-![Screenshot 16](screenshots/16.webp)
+![They mask up too](screenshots/16.webp)
+
+![Give them your car](screenshots/17.webp)
+
+![Don't get caught](screenshots/18.webp)
+
+![Lucia and Jason notice too](screenshots/19.webp)
+
+![Settings](screenshots/20.webp)
 
 ---
 
